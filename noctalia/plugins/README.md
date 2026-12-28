@@ -1,6 +1,6 @@
 # Noctalia v5 Local Plugins
 
-> **Note:** These plugins (`minimal-fetch`, `minimal-places`, `minimal-sysmon`, and `wallcraft`) are **vibe-coded** and shared open-source as-is. Expect rough edges and possible breaking changes across Noctalia v5 updates.
+> **Note:** These plugins (`minimal-fetch`, `minimal-places`, `minimal-sysmon`, and `wallcraft`) are **vibecoded** and shared opensource as-is. Expect rough edges and possible breaking changes across Noctalia v5 updates.
 
 ## Included Plugins
 - `local/minimal-fetch`
