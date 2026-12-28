@@ -1,0 +1,22 @@
+{
+  "settings.show_temp.label": "Show CPU Temperature",
+  "settings.show_temp.description": "Display CPU temperature when a sensor is available.",
+  "settings.show_disk.label": "Show Root Disk (/)",
+  "settings.show_disk.description": "Include root filesystem usage percentage.",
+  "settings.show_shadow.label": "Text Shadow",
+  "settings.show_shadow.description": "Enable drop shadows behind labels.",
+  "settings.font_size.label": "Font Size",
+  "settings.font_size.description": "Label font size in logical pixels.",
+  "settings.widget_width.label": "Graph / Bars Width",
+  "settings.widget_width.description": "Fixed width in pixels for the Graph and Bars widgets.",
+  "settings.minimal_width.label": "Minimal Widget Width",
+  "settings.minimal_width.description": "Fixed width in pixels for the Minimal (values-only) widget.",
+  "settings.accent_color.label": "Primary Color",
+  "settings.accent_color.description": "Color for primary values, CPU line, and bar fills.",
+  "settings.muted_color.label": "Secondary Color",
+  "settings.muted_color.description": "Color for labels, RAM graph line, and dividers.",
+  "settings.track_color.label": "Bar Track Color",
+  "settings.track_color.description": "Background track color in the Progress Bars widget.",
+  "settings.font_family.label": "Custom Font Family",
+  "settings.font_family.description": "Font name (e.g. ArcadeClassic) or full path to a .ttf/.otf file."
+}

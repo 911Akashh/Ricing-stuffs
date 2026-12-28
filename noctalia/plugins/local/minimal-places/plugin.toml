@@ -1,0 +1,325 @@
+id = "local/minimal-places"
+name = "Minimal Places"
+version = "3.2.0"
+author = "local"
+license = "MIT"
+description = "Minimal, configurable vertical app launcher using real application icons."
+plugin_api = 51
+
+[[desktop_widget]]
+id = "places"
+entry = "places.luau"
+
+# --- Layout & Appearance ---
+
+[[setting]]
+key = "icon_size"
+type = "int"
+label_key = "settings.icon_size.label"
+description_key = "settings.icon_size.description"
+default = 34
+min = 18
+max = 64
+step = 2
+
+[[setting]]
+key = "icon_radius"
+type = "int"
+label_key = "settings.icon_radius.label"
+description_key = "settings.icon_radius.description"
+default = 8
+min = 0
+max = 32
+step = 2
+
+[[setting]]
+key = "item_gap"
+type = "int"
+label_key = "settings.item_gap.label"
+description_key = "settings.item_gap.description"
+default = 10
+min = 0
+max = 32
+step = 2
+
+[[setting]]
+key = "tile_padding"
+type = "int"
+label_key = "settings.tile_padding.label"
+description_key = "settings.tile_padding.description"
+default = 8
+min = 0
+max = 16
+step = 1
+
+[[setting]]
+key = "tile_radius"
+type = "int"
+label_key = "settings.tile_radius.label"
+description_key = "settings.tile_radius.description"
+default = 10
+min = 0
+max = 24
+step = 2
+
+[[setting]]
+key = "widget_width"
+type = "int"
+label_key = "settings.widget_width.label"
+description_key = "settings.widget_width.description"
+default = 180
+min = 110
+max = 340
+step = 10
+
+[[setting]]
+key = "show_tiles"
+type = "bool"
+label_key = "settings.show_tiles.label"
+description_key = "settings.show_tiles.description"
+default = false
+
+[[setting]]
+key = "hover_effect"
+type = "bool"
+label_key = "settings.hover_effect.label"
+description_key = "settings.hover_effect.description"
+default = true
+
+[[setting]]
+key = "show_labels"
+type = "bool"
+label_key = "settings.show_labels.label"
+description_key = "settings.show_labels.description"
+default = true
+
+[[setting]]
+key = "font_size"
+type = "int"
+label_key = "settings.font_size.label"
+description_key = "settings.font_size.description"
+default = 16
+min = 10
+max = 28
+step = 1
+
+[[setting]]
+key = "font_weight"
+type = "select"
+label_key = "settings.font_weight.label"
+description_key = "settings.font_weight.description"
+default = "semibold"
+options = [
+  { value = "normal", label_key = "settings.font_weight.normal" },
+  { value = "medium", label_key = "settings.font_weight.medium" },
+  { value = "semibold", label_key = "settings.font_weight.semibold" },
+  { value = "bold", label_key = "settings.font_weight.bold" }
+]
+
+[[setting]]
+key = "show_shadow"
+type = "bool"
+label_key = "settings.show_shadow.label"
+description_key = "settings.show_shadow.description"
+default = true
+
+[[setting]]
+key = "label_color"
+type = "color"
+label_key = "settings.label_color.label"
+description_key = "settings.label_color.description"
+default = "primary"
+
+[[setting]]
+key = "tile_color"
+type = "color"
+label_key = "settings.tile_color.label"
+description_key = "settings.tile_color.description"
+default = "surface_container"
+
+[[setting]]
+key = "font_family"
+type = "string"
+label_key = "settings.font_family.label"
+description_key = "settings.font_family.description"
+default = ""
+
+# --- Slot 1: Files ---
+
+[[setting]]
+key = "slot1_enabled"
+type = "bool"
+label_key = "settings.slot1_enabled.label"
+description_key = "settings.slot1_enabled.description"
+default = true
+
+[[setting]]
+key = "slot1_label"
+type = "string"
+label_key = "settings.slot1_label.label"
+description_key = "settings.slot1_label.description"
+default = "Files"
+
+[[setting]]
+key = "slot1_icon"
+type = "string"
+label_key = "settings.slot1_icon.label"
+description_key = "settings.slot1_icon.description"
+default = "luciole"
+
+[[setting]]
+key = "slot1_cmd"
+type = "string"
+label_key = "settings.slot1_cmd.label"
+description_key = "settings.slot1_cmd.description"
+default = "luciole"
+
+# --- Slot 2: Terminal ---
+
+[[setting]]
+key = "slot2_enabled"
+type = "bool"
+label_key = "settings.slot2_enabled.label"
+description_key = "settings.slot2_enabled.description"
+default = true
+
+[[setting]]
+key = "slot2_label"
+type = "string"
+label_key = "settings.slot2_label.label"
+description_key = "settings.slot2_label.description"
+default = "Terminal"
+
+[[setting]]
+key = "slot2_icon"
+type = "string"
+label_key = "settings.slot2_icon.label"
+description_key = "settings.slot2_icon.description"
+default = "foot"
+
+[[setting]]
+key = "slot2_cmd"
+type = "string"
+label_key = "settings.slot2_cmd.label"
+description_key = "settings.slot2_cmd.description"
+default = "foot"
+
+# --- Slot 3: Browser ---
+
+[[setting]]
+key = "slot3_enabled"
+type = "bool"
+label_key = "settings.slot3_enabled.label"
+description_key = "settings.slot3_enabled.description"
+default = true
+
+[[setting]]
+key = "slot3_label"
+type = "string"
+label_key = "settings.slot3_label.label"
+description_key = "settings.slot3_label.description"
+default = "Browser"
+
+[[setting]]
+key = "slot3_icon"
+type = "string"
+label_key = "settings.slot3_icon.label"
+description_key = "settings.slot3_icon.description"
+default = "brave-origin"
+
+[[setting]]
+key = "slot3_cmd"
+type = "string"
+label_key = "settings.slot3_cmd.label"
+description_key = "settings.slot3_cmd.description"
+default = "brave-origin"
+
+# --- Slot 4: Music ---
+
+[[setting]]
+key = "slot4_enabled"
+type = "bool"
+label_key = "settings.slot4_enabled.label"
+description_key = "settings.slot4_enabled.description"
+default = true
+
+[[setting]]
+key = "slot4_label"
+type = "string"
+label_key = "settings.slot4_label.label"
+description_key = "settings.slot4_label.description"
+default = "Music"
+
+[[setting]]
+key = "slot4_icon"
+type = "string"
+label_key = "settings.slot4_icon.label"
+description_key = "settings.slot4_icon.description"
+default = "mochy-music"
+
+[[setting]]
+key = "slot4_cmd"
+type = "string"
+label_key = "settings.slot4_cmd.label"
+description_key = "settings.slot4_cmd.description"
+default = "mochy-music"
+
+# --- Slot 5: Settings ---
+
+[[setting]]
+key = "slot5_enabled"
+type = "bool"
+label_key = "settings.slot5_enabled.label"
+description_key = "settings.slot5_enabled.description"
+default = true
+
+[[setting]]
+key = "slot5_label"
+type = "string"
+label_key = "settings.slot5_label.label"
+description_key = "settings.slot5_label.description"
+default = "Settings"
+
+[[setting]]
+key = "slot5_icon"
+type = "string"
+label_key = "settings.slot5_icon.label"
+description_key = "settings.slot5_icon.description"
+default = "preferences-system"
+
+[[setting]]
+key = "slot5_cmd"
+type = "string"
+label_key = "settings.slot5_cmd.label"
+description_key = "settings.slot5_cmd.description"
+default = "noctalia msg settings-toggle"
+
+# --- Slot 6: Wallpapers ---
+
+[[setting]]
+key = "slot6_enabled"
+type = "bool"
+label_key = "settings.slot6_enabled.label"
+description_key = "settings.slot6_enabled.description"
+default = true
+
+[[setting]]
+key = "slot6_label"
+type = "string"
+label_key = "settings.slot6_label.label"
+description_key = "settings.slot6_label.description"
+default = "Walls"
+
+[[setting]]
+key = "slot6_icon"
+type = "string"
+label_key = "settings.slot6_icon.label"
+description_key = "settings.slot6_icon.description"
+default = "preferences-desktop-wallpaper"
+
+[[setting]]
+key = "slot6_cmd"
+type = "string"
+label_key = "settings.slot6_cmd.label"
+description_key = "settings.slot6_cmd.description"
+default = "noctalia msg panel-toggle local/wallcraft:carousel"

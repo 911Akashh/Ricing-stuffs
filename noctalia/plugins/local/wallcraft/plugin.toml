@@ -1,0 +1,154 @@
+id = "local/wallcraft"
+name = "Wallcraft Carousel"
+version = "3.0.0"
+author = "local"
+license = "MIT"
+description = "Minimal vertical 5-card coverflow wallpaper switcher for Noctalia v5."
+plugin_api = 51
+
+[[service]]
+id = "engine"
+entry = "engine.luau"
+
+[[panel]]
+id = "carousel"
+entry = "carousel.luau"
+width = 270
+height = "content"
+max_height = 560
+dismiss_on_outside_click = true
+layer = "follow"
+capture_keys = ["Up", "Down", "k", "j", "Return", "r"]
+
+[[widget]]
+id = "bar"
+entry = "bar.luau"
+hover_highlight = false
+
+# --- Library ---
+
+[[setting]]
+key = "wallpaper_dirs"
+type = "string"
+label_key = "settings.wallpaper_dirs.label"
+description_key = "settings.wallpaper_dirs.description"
+default = ""
+
+[[setting]]
+key = "exclude_patterns"
+type = "string"
+label_key = "settings.exclude_patterns.label"
+description_key = "settings.exclude_patterns.description"
+default = ""
+
+# --- Vertical Carousel Appearance ---
+
+[[setting]]
+key = "center_width"
+type = "int"
+label_key = "settings.center_width.label"
+description_key = "settings.center_width.description"
+default = 224
+min = 160
+max = 256
+step = 16
+
+[[setting]]
+key = "card_radius"
+type = "int"
+label_key = "settings.card_radius.label"
+description_key = "settings.card_radius.description"
+default = 12
+min = 0
+max = 24
+step = 2
+
+[[setting]]
+key = "card_gap"
+type = "int"
+label_key = "settings.card_gap.label"
+description_key = "settings.card_gap.description"
+default = 6
+min = 2
+max = 12
+step = 2
+
+[[setting]]
+key = "mid_opacity_percent"
+type = "int"
+label_key = "settings.mid_opacity_percent.label"
+description_key = "settings.mid_opacity_percent.description"
+default = 60
+min = 25
+max = 100
+step = 5
+
+[[setting]]
+key = "outer_opacity_percent"
+type = "int"
+label_key = "settings.outer_opacity_percent.label"
+description_key = "settings.outer_opacity_percent.description"
+default = 32
+min = 15
+max = 90
+step = 5
+
+[[setting]]
+key = "show_progress_bar"
+type = "bool"
+label_key = "settings.show_progress_bar.label"
+description_key = "settings.show_progress_bar.description"
+default = true
+
+[[setting]]
+key = "show_hints"
+type = "bool"
+label_key = "settings.show_hints.label"
+description_key = "settings.show_hints.description"
+default = true
+
+[[setting]]
+key = "hover_effect"
+type = "bool"
+label_key = "settings.hover_effect.label"
+description_key = "settings.hover_effect.description"
+default = true
+
+# --- Bar Widget ---
+
+[[setting]]
+key = "bar_show_thumb"
+type = "bool"
+label_key = "settings.bar_show_thumb.label"
+description_key = "settings.bar_show_thumb.description"
+default = true
+
+# --- Theme & Typography ---
+
+[[setting]]
+key = "accent_color"
+type = "color"
+label_key = "settings.accent_color.label"
+description_key = "settings.accent_color.description"
+default = "primary"
+
+[[setting]]
+key = "muted_color"
+type = "color"
+label_key = "settings.muted_color.label"
+description_key = "settings.muted_color.description"
+default = "secondary"
+
+[[setting]]
+key = "surface_color"
+type = "color"
+label_key = "settings.surface_color.label"
+description_key = "settings.surface_color.description"
+default = "surface_container"
+
+[[setting]]
+key = "font_family"
+type = "string"
+label_key = "settings.font_family.label"
+description_key = "settings.font_family.description"
+default = ""

@@ -1,0 +1,98 @@
+id = "local/minimal-sysmon"
+name = "Minimal System Monitor"
+version = "2.0.0"
+author = "local"
+license = "MIT"
+description = "Minimalist system monitor with separate Graph, Bars, and Minimal desktop/lockscreen widgets."
+plugin_api = 51
+
+[[desktop_widget]]
+id = "graph"
+entry = "graph.luau"
+
+[[desktop_widget]]
+id = "bars"
+entry = "bars.luau"
+
+[[desktop_widget]]
+id = "minimal"
+entry = "minimal.luau"
+
+[[setting]]
+key = "show_temp"
+type = "bool"
+label_key = "settings.show_temp.label"
+description_key = "settings.show_temp.description"
+default = true
+
+[[setting]]
+key = "show_disk"
+type = "bool"
+label_key = "settings.show_disk.label"
+description_key = "settings.show_disk.description"
+default = false
+
+[[setting]]
+key = "show_shadow"
+type = "bool"
+label_key = "settings.show_shadow.label"
+description_key = "settings.show_shadow.description"
+default = true
+
+[[setting]]
+key = "font_size"
+type = "int"
+label_key = "settings.font_size.label"
+description_key = "settings.font_size.description"
+default = 14
+min = 10
+max = 32
+step = 1
+
+[[setting]]
+key = "widget_width"
+type = "int"
+label_key = "settings.widget_width.label"
+description_key = "settings.widget_width.description"
+default = 220
+min = 140
+max = 420
+step = 10
+
+[[setting]]
+key = "minimal_width"
+type = "int"
+label_key = "settings.minimal_width.label"
+description_key = "settings.minimal_width.description"
+default = 200
+min = 120
+max = 420
+step = 10
+
+[[setting]]
+key = "accent_color"
+type = "color"
+label_key = "settings.accent_color.label"
+description_key = "settings.accent_color.description"
+default = "primary"
+
+[[setting]]
+key = "muted_color"
+type = "color"
+label_key = "settings.muted_color.label"
+description_key = "settings.muted_color.description"
+default = "secondary"
+
+[[setting]]
+key = "track_color"
+type = "color"
+label_key = "settings.track_color.label"
+description_key = "settings.track_color.description"
+default = "surface_container"
+
+[[setting]]
+key = "font_family"
+type = "string"
+label_key = "settings.font_family.label"
+description_key = "settings.font_family.description"
+default = ""

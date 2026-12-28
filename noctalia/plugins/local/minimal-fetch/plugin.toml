@@ -1,0 +1,149 @@
+id = "local/minimal-fetch"
+name = "Minimal Fetch"
+version = "1.1.0"
+author = "local"
+license = "MIT"
+description = "Minimalist fastfetch-style profile card with avatar, OS, WM, OS age, uptime, and date/time."
+plugin_api = 51
+
+[[desktop_widget]]
+id = "fetch"
+entry = "fetch.luau"
+
+[[setting]]
+key = "avatar_path"
+type = "string"
+label_key = "settings.avatar_path.label"
+description_key = "settings.avatar_path.description"
+default = ""
+
+[[setting]]
+key = "avatar_size"
+type = "int"
+label_key = "settings.avatar_size.label"
+description_key = "settings.avatar_size.description"
+default = 88
+min = 40
+max = 180
+step = 4
+
+[[setting]]
+key = "avatar_radius"
+type = "int"
+label_key = "settings.avatar_radius.label"
+description_key = "settings.avatar_radius.description"
+default = 44
+min = 0
+max = 90
+step = 2
+
+[[setting]]
+key = "avatar_border_width"
+type = "int"
+label_key = "settings.avatar_border_width.label"
+description_key = "settings.avatar_border_width.description"
+default = 2
+min = 0
+max = 6
+step = 1
+
+[[setting]]
+key = "show_user_host"
+type = "bool"
+label_key = "settings.show_user_host.label"
+description_key = "settings.show_user_host.description"
+default = false
+
+[[setting]]
+key = "show_os"
+type = "bool"
+label_key = "settings.show_os.label"
+description_key = "settings.show_os.description"
+default = true
+
+[[setting]]
+key = "show_wm"
+type = "bool"
+label_key = "settings.show_wm.label"
+description_key = "settings.show_wm.description"
+default = true
+
+[[setting]]
+key = "show_os_age"
+type = "bool"
+label_key = "settings.show_os_age.label"
+description_key = "settings.show_os_age.description"
+default = true
+
+[[setting]]
+key = "show_uptime"
+type = "bool"
+label_key = "settings.show_uptime.label"
+description_key = "settings.show_uptime.description"
+default = true
+
+[[setting]]
+key = "show_datetime"
+type = "bool"
+label_key = "settings.show_datetime.label"
+description_key = "settings.show_datetime.description"
+default = true
+
+[[setting]]
+key = "datetime_pill"
+type = "bool"
+label_key = "settings.datetime_pill.label"
+description_key = "settings.datetime_pill.description"
+default = true
+
+[[setting]]
+key = "use_24h"
+type = "bool"
+label_key = "settings.use_24h.label"
+description_key = "settings.use_24h.description"
+default = true
+
+[[setting]]
+key = "show_shadow"
+type = "bool"
+label_key = "settings.show_shadow.label"
+description_key = "settings.show_shadow.description"
+default = true
+
+[[setting]]
+key = "font_size"
+type = "int"
+label_key = "settings.font_size.label"
+description_key = "settings.font_size.description"
+default = 13
+min = 10
+max = 24
+step = 1
+
+[[setting]]
+key = "accent_color"
+type = "color"
+label_key = "settings.accent_color.label"
+description_key = "settings.accent_color.description"
+default = "primary"
+
+[[setting]]
+key = "muted_color"
+type = "color"
+label_key = "settings.muted_color.label"
+description_key = "settings.muted_color.description"
+default = "secondary"
+
+[[setting]]
+key = "pill_bg_color"
+type = "color"
+label_key = "settings.pill_bg_color.label"
+description_key = "settings.pill_bg_color.description"
+default = "surface_container"
+
+[[setting]]
+key = "font_family"
+type = "string"
+label_key = "settings.font_family.label"
+description_key = "settings.font_family.description"
+default = ""

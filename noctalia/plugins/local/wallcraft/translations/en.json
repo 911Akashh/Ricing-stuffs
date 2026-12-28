@@ -1,0 +1,35 @@
+{
+  "settings.wallpaper_dirs.label": "Wallpaper Directories",
+  "settings.wallpaper_dirs.description": "Comma-separated folder paths. Leave empty to use Noctalia's active wallpaper folder.",
+  "settings.exclude_patterns.label": "Exclude Keywords / Folders",
+  "settings.exclude_patterns.description": "Comma-separated folder or filename fragments to skip.",
+
+  "settings.center_width.label": "Center Card Width",
+  "settings.center_width.description": "Width of the main center 16:9 card. The other 4 cards scale proportionally.",
+  "settings.card_radius.label": "Card Corner Radius",
+  "settings.card_radius.description": "Corner roundness for the center and side preview cards.",
+  "settings.card_gap.label": "Vertical Gap",
+  "settings.card_gap.description": "Spacing in pixels between stacked wallpaper cards.",
+  "settings.mid_opacity_percent.label": "Adjacent Cards Opacity (%)",
+  "settings.mid_opacity_percent.description": "Opacity of the 2 medium cards directly above and below center.",
+  "settings.outer_opacity_percent.label": "Outer Cards Opacity (%)",
+  "settings.outer_opacity_percent.description": "Opacity of the 2 smallest cards at the top and bottom ends.",
+  "settings.show_progress_bar.label": "Show Position Bar",
+  "settings.show_progress_bar.description": "Display a slim progress indicator above the index counter.",
+  "settings.show_hints.label": "Show Keyboard Hints",
+  "settings.show_hints.description": "Show the subtle keyboard shortcut strip at the bottom.",
+  "settings.hover_effect.label": "Hover Lift & Brighten",
+  "settings.hover_effect.description": "Gently scale and brighten side cards when hovered.",
+
+  "settings.bar_show_thumb.label": "Bar: Show Mini Thumbnail",
+  "settings.bar_show_thumb.description": "Show a tiny rounded preview of the current wallpaper in the bar.",
+
+  "settings.accent_color.label": "Primary Color",
+  "settings.accent_color.description": "Theme color for the center card border, active pill, and progress bar.",
+  "settings.muted_color.label": "Secondary Color",
+  "settings.muted_color.description": "Theme color for the counter and keyboard hints.",
+  "settings.surface_color.label": "Pill & Track Surface Color",
+  "settings.surface_color.description": "Theme color for the status pill and progress bar track.",
+  "settings.font_family.label": "Custom Font Family",
+  "settings.font_family.description": "Font name (e.g. ArcadeClassic) or full path to a .ttf/.otf file."
+}
