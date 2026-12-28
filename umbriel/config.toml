@@ -22,10 +22,10 @@ show_cheatsheet = false
 [appearance]
 prefer_no_csd = true
 border_width = 2
-corner_radius = 8
+corner_radius = 12
 
 [appearance.blur]
-radius = 3
+radius = 2
 
 [appearance.tab_bar]
 style = "indicator"
@@ -66,7 +66,7 @@ accel_profile = "flat"
 "Mod+Shift+C" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+X" = "spawn noctalia msg panel-toggle session"
 "Mod+Shift+Comma" = "spawn noctalia msg settings-toggle"
-"Mod+Alt+W" = "spawn noctalia msg panel-toggle wallpaper"
+"Mod+W" = "spawn noctalia msg panel-toggle local/wallcraft:carousel"
 "Mod+Shift+W" = "spawn noctalia msg wallpaper-random"
 "Mod+Shift+L" = "spawn noctalia msg session lock"
 
@@ -116,7 +116,6 @@ accel_profile = "flat"
 "Mod+Period" = "window-consume-right"
 "Mod+Ctrl+Comma" = "window-consume-from-left"
 "Mod+Ctrl+Period" = "window-consume-from-right"
-"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
 "Mod+Alt+Right" = "column-focus-tab-next"
 "Mod+Alt+Left" = "column-focus-tab-previous"
 "Mod+WheelUp" = "window-focus-left"
@@ -166,6 +165,8 @@ center_on_overview_select = true
 # ==============================================================================
 [[window_rule]]
 blur = true
+blur_optimized = false
+shadow = false
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
@@ -203,7 +204,7 @@ default_floating_size_px = { width = 900, height = 600 }
 # Layer Rules (Noctalia v5 Blur)
 # ==============================================================================
 [[layer_rule]]
-match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
 blur = true
 blur_ignore_alpha = 0.4
 blur_popups = true
@@ -211,6 +212,10 @@ blur_popups = true
 [[layer_rule]]
 match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
 blur_optimized = false
+
+[[layer_rule]]
+match.namespace = "^noctalia-desktop-widget-.*$"
+blur = false
 
 # ==============================================================================
 # Overview & Dimming
