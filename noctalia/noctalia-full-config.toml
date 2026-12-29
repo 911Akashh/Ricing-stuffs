@@ -22,95 +22,82 @@ enabled = false
 tint_intensity = 0.30000001192092896
 
 [bar]
-order = [ "rounded", "default" ]
+order = [ "rounded", "opque" ]
 
-    [bar.default]
+    [bar.opque]
     auto_hide = false
     auto_hide_delay_ms = 0
     auto_hide_reserve_space = false
-    background_opacity = 0.0
+    background_opacity = 1.0
     border = "outline_variant"
     border_width = 0.0
-    capsule = false
-    capsule_border_width = 1.0
+    capsule = true
+    capsule_border_width = 0.0
     capsule_fill = "surface_container"
     capsule_opacity = 1.0
     capsule_padding = 6.0
     capsule_radius = 0.0
-    capsule_thickness = 0.8999999761581421
+    capsule_thickness = 0.7599999904632568
     center = [ "clock" ]
+    color = "primary"
     compositor_blur = false
     concave_edge_corners = true
-    contact_shadow = true
-    enabled = false
-    end = [ "group:g2", "spacer_2", "group:g3" ]
+    contact_shadow = false
+    enabled = true
+    end = [ "group:g3", "spacer_7", "session" ]
     font_scale = 1.0
-    font_weight = 700
+    font_weight = 300
     hover_highlight = true
+    icon_color = "primary"
     layer = "top"
-    margin_edge = 6
-    margin_ends = "5%"
-    margin_opposite_edge = 0
-    padding = 14
+    margin_edge = 12
+    margin_ends = "23%"
+    margin_opposite_edge = 11
+    padding = 20
     panel_overlap = 1
     position = "top"
-    radius = 12
-    radius_bottom_left = 12
-    radius_bottom_right = 12
-    radius_top_left = 12
-    radius_top_right = 12
+    radius = 0
+    radius_bottom_left = 0
+    radius_bottom_right = 0
+    radius_top_left = 0
+    radius_top_right = 0
     reserve_space = true
-    scale = 1.149999976158142
+    scale = 1.25
     shadow = true
     show_on_workspace_switch = true
     show_tooltip = true
     smart_auto_hide = false
-    start = [ "workspaces", "spacer_4", "media", "spacer_3", "group:g1", "bar_2" ]
-    thickness = 35
+    start = [ "workspaces", "spacer_9", "group:g2" ]
+    thickness = 26
     widget_spacing = 6
 
-        [bar.default.dead_zone]
+        [bar.opque.dead_zone]
         click_through = false
 
-        [[bar.default.capsule_group]]
+        [[bar.opque.capsule_group]]
         accordion = false
         accordion_direction = "end"
-        border = ""
         border_width = 1.0
         enabled = true
-        fill = "on_primary"
-        foreground = "primary"
-        id = "g1"
-        members = [ "clipboard", "widget_2", "tray" ]
-        opacity = 0.5
-        padding = 7.0
-        radius = 0.0
-
-        [[bar.default.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border = ""
-        border_width = 1.5
-        enabled = true
-        fill = "on_primary"
-        foreground = "primary"
+        fill = "secondary"
+        foreground = "on_primary"
         id = "g2"
-        members = [ "bluetooth", "network", "clipboard", "notifications" ]
-        opacity = 0.5
-        padding = 6.0
+        members = [ "widget_4", "clipboard", "tray" ]
+        opacity = 1.0
+        padding = 9.0
 
-        [[bar.default.capsule_group]]
+        [[bar.opque.capsule_group]]
         accordion = false
         accordion_direction = "end"
-        border = ""
-        border_width = 1.5
+        border = "on_primary"
+        border_width = 0.5
         enabled = true
-        fill = "on_primary"
-        foreground = "primary"
+        fill = "secondary"
+        foreground = "on_primary"
         id = "g3"
-        members = [ "cpu", "ram", "session" ]
-        opacity = 0.5
-        padding = 7.0
+        members = [ "ram", "spacer_8", "cpu" ]
+        opacity = 1.0
+        padding = 8.0
 
     [bar.rounded]
     auto_hide = false
@@ -133,7 +120,7 @@ order = [ "rounded", "default" ]
     compositor_blur = false
     concave_edge_corners = true
     contact_shadow = true
-    enabled = true
+    enabled = false
     end = [ "group:g2", "group:g3" ]
     font_scale = 1.0
     font_weight = 700
@@ -294,8 +281,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000004]
     box_height = 120.0
     box_width = 216.0
-    cx = 1680.0
-    cy = 960.0
+    cx = 1440.0
+    cy = 612.0
     enabled = true
     output = "eDP-1"
     placement_height = 1080.0
@@ -304,7 +291,11 @@ widget_order = [
     type = "media_player"
 
         [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
+        background_color = "primary"
         background_opacity = 0.5
+        background_radius = 0
+        color = "on_primary_container"
+        font_family = "Adwaita Mono"
         layout = "horizontal"
 
     [desktop_widgets.widget.desktop-widget-0000000000000006]
@@ -326,8 +317,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000007]
     box_height = 176.0
     box_width = 320.0
-    cx = 1664.0
-    cy = 244.0
+    cx = 1712.0
+    cy = 212.0
     enabled = true
     output = "eDP-1"
     placement_height = 1080.0
@@ -336,14 +327,16 @@ widget_order = [
     type = "local/minimal-fetch:fetch"
 
         [desktop_widgets.widget.desktop-widget-0000000000000007.settings]
+        background_color = "primary"
         background_opacity = 0.5
         background_padding = 15
+        background_radius = 0
 
     [desktop_widgets.widget.desktop-widget-0000000000000008]
     box_height = 120.0
     box_width = 288.0
-    cx = 1680.0
-    cy = 804.0
+    cx = 1332.0
+    cy = 336.0
     enabled = true
     output = "eDP-1"
     placement_height = 1080.0
@@ -353,13 +346,15 @@ widget_order = [
 
         [desktop_widgets.widget.desktop-widget-0000000000000008.settings]
         background = true
+        background_color = "primary"
         background_opacity = 0.5
+        background_radius = 0
 
     [desktop_widgets.widget.desktop-widget-0000000000000009]
     box_height = 240.0
     box_width = 168.0
-    cx = 1404.0
-    cy = 900.0
+    cx = 1764.0
+    cy = 468.0
     enabled = true
     output = "eDP-1"
     placement_height = 1080.0
@@ -369,7 +364,9 @@ widget_order = [
 
         [desktop_widgets.widget.desktop-widget-0000000000000009.settings]
         background = true
+        background_color = "primary"
         background_opacity = 0.4
+        background_radius = 0
 
 [dock]
 active_monitor_only = false
@@ -377,29 +374,29 @@ active_opacity = 1.0
 active_scale = 1.0
 auto_hide = false
 auto_hide_reveal_delay_ms = 250
-background_opacity = 0.4099999964237213
+background_opacity = 0.29999998211860657
 border = "outline_variant"
 border_width = 0.0
 colorize_icons = false
 compositor_blur = true
 concave_edge_corners = true
 cross_axis_padding = 8
-enabled = true
+enabled = false
 icon_saturation = 1.0
 icon_shadow = false
 icon_size = 35
 inactive_opacity = 0.699999988079071
 inactive_scale = 0.699999988079071
-item_spacing = 6
+item_spacing = 10
 launcher_custom_image = ""
 launcher_custom_image_colorize = false
 launcher_icon = "noctalia"
-launcher_position = "start"
+launcher_position = "none"
 layer = "top"
 magnification = true
 magnification_scale = 1.4500000476837158
-main_axis_padding = 16
-margin_edge = 10
+main_axis_padding = 19
+margin_edge = 12
 margin_ends = 0
 pinned = [
     "appimagekit_227d321c6728aba1ebe0159816eff873-OneClient",
@@ -407,12 +404,12 @@ pinned = [
     "brave-origin",
     "dev.noctalia.luciole"
 ]
-position = "bottom"
-radius = 30
-radius_bottom_left = 30
-radius_bottom_right = 30
-radius_top_left = 30
-radius_top_right = 30
+position = "left"
+radius = 0
+radius_bottom_left = 0
+radius_bottom_right = 0
+radius_top_left = 0
+radius_top_right = 0
 reserve_space = false
 shadow = true
 show_dots = true
@@ -726,22 +723,28 @@ wallpaper_dir = "/home/akash/Pictures/wallpapers"
 [plugin_settings."ishan0121/wallpaper-deck"]
 wallpaper_dir = "~/Pictures/wallpapers"
 
+[plugin_settings."jgarza/wallhive"]
+pause_blur = true
+speed = "relaxed"
+
 [plugin_settings."local/minimal-clock"]
 font_family = "ArcadeClassic"
 muted_color = "primary"
 
 [plugin_settings."local/minimal-fetch"]
+accent_color = "on_primary"
 avatar_border_width = 0
 avatar_path = "/home/akash/Downloads/images/monster_fastfetch.png"
 avatar_radius = 0
 avatar_size = 164
 font_size = 16
-muted_color = "primary"
+muted_color = "on_primary"
 
 [plugin_settings."local/minimal-places"]
 cmd_music = "mochy"
 font_size = 14
 icon_size = 32
+label_color = "on_primary"
 show_header = false
 show_subtitles = false
 slot5_enabled = false
@@ -749,9 +752,11 @@ slot6_icon = "/home/akash/Downloads/images/wallicn2.png"
 tile_color = "on_primary_container"
 
 [plugin_settings."local/minimal-sysmon"]
+accent_color = "on_primary"
 display_mode = "bars"
 font_family = "ArcadeClassic"
-muted_color = "tertiary"
+muted_color = "on_primary"
+track_color = "on_surface"
 
 [plugin_settings."local/wallcraft"]
 carousel_layer = "top"
@@ -781,7 +786,8 @@ enabled = [
     "local/minimal-fetch",
     "local/minimal-places",
     "local/wallcraft",
-    "noctalia/screen_recorder"
+    "noctalia/screen_recorder",
+    "jgarza/wallhive"
 ]
 
     [[plugins.source]]
@@ -802,6 +808,12 @@ enabled = [
     location = "/home/akash/.local/share/noctalia/plugins/local"
     name = "my-local"
 
+    [[plugins.source]]
+    enabled = true
+    kind = "path"
+    location = "/home/akash/.local/share/noctalia-plugins"
+    name = "local"
+
 [shell]
 app_icon_color = "shadow"
 app_icon_source = "desktop"
@@ -815,7 +827,7 @@ clipboard_enabled = true
 clipboard_history_max_entries = 100
 clipboard_image_action_command = ""
 clipboard_keep_from_closed_apps = true
-corner_radius_scale = 2.0
+corner_radius_scale = 0.0
 date_format = "%A, %x"
 disable_mipmaps = false
 external_ip_enabled = false
@@ -827,7 +839,6 @@ launch_apps_custom_command = ""
 niri_overview_close_on_launch_enabled = false
 niri_overview_type_to_launch_enabled = false
 offline_mode = false
-panel_anchor_bar = "default"
 password_style = "random"
 polkit_agent = true
 polkit_colorize_icons = false
@@ -1080,7 +1091,7 @@ community_palette = "Breeze"
 custom_palette = ""
 mode = "dark"
 pure_black_dark = false
-shell_mode = "dark"
+shell_mode = "light"
 source = "wallpaper"
 sync_color_scheme = true
 terminal_colors = "palette"
@@ -1141,16 +1152,20 @@ type = "noctalia/lyrics:bar"
 width = 240
 
 [widget.clock]
-capsule_border = "secondary"
-capsule_fill = "on_primary"
-capsule_foreground = "primary"
+capsule_border = "on_primary"
+capsule_fill = "secondary"
+capsule_foreground = "on_primary"
 capsule_opacity = 0.5
+capsule_padding = 12
 capsule_radius = "auto"
+color = "primary"
 font_weight = 700
 format = """{:%H:%M %a,%b %-d}
 """
 scale = 0.9
 type = "clock"
+vertical_format = """{:%H\\n%M\\n—\\n%d\\n%b}
+"""
 
 [widget.cpu]
 glyph_position = "after"
@@ -1223,6 +1238,12 @@ visualization = "none"
 [widget.recorder]
 type = "noctalia/screen_recorder:recorder"
 
+[widget.session]
+capsule_fill = "secondary"
+color = "on_primary"
+icon_color = "on_primary"
+type = "session"
+
 [widget.spacer]
 interactive = false
 type = "spacer"
@@ -1246,6 +1267,16 @@ type = "spacer"
 type = "spacer"
 
 [widget.spacer_6]
+type = "spacer"
+
+[widget.spacer_7]
+type = "spacer"
+
+[widget.spacer_8]
+scale = 0.45
+type = "spacer"
+
+[widget.spacer_9]
 type = "spacer"
 
 [widget.sysmon]
@@ -1274,10 +1305,15 @@ type = "yuuto/arch-updater:widget"
 [widget.widget_3]
 type = "yuuto/arch-updater:widget"
 
+[widget.widget_4]
+config_badge = false
+show_count = false
+type = "yuuto/arch-updater:widget"
+
 [widget.workspaces]
 active_pill_size = 2.0
 capsule_border = "secondary"
-capsule_fill = "on_primary"
+capsule_fill = "tertiary"
 capsule_foreground = "primary"
 capsule_opacity = 0.48
 capsule_padding = 8
@@ -1288,5 +1324,5 @@ label_source = "name"
 max_label_chars = 3
 pill_scale = 0.8
 scale = 1.1500000000000001
-style = "focus_hint"
+show_icons = false
 type = "workspaces"
